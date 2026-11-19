@@ -1,0 +1,8 @@
+{
+  "nota": "PALABRAS DE EJEMPLO: reemplazar por las definitivas. Se escriben normal (sin tildes; LL y RR cuentan como una letra). El AFD se genera y minimiza automáticamente a partir de esta lista.",
+  "min_letras": 4,
+  "max_letras": 5,
+  "usar_simbolo_fin": true,
+  "simbolo_fin": "#",
+  "palabras": ["CASA", "CAMA", "MESA", "GATO", "PATO", "LUNA"]
+}

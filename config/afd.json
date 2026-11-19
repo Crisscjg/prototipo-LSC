@@ -1,0 +1,19 @@
+{
+  "nombre": "Secuencia de vocales",
+  "descripcion": "AFD inicial del diseño funcional: acepta la secuencia A -> E -> I -> O -> U. El símbolo vacío conserva el estado y cualquier seña fuera de orden lleva al estado de rechazo.",
+  "simbolo_vacio": "∅",
+  "alfabeto": ["A", "E", "I", "O", "U", "∅"],
+  "estados": ["q0", "q1", "q2", "q3", "q4", "q5", "qR"],
+  "estado_inicial": "q0",
+  "estados_aceptacion": ["q5"],
+  "estado_rechazo": "qR",
+  "vacio_conserva_estado": true,
+  "completar_con_rechazo": true,
+  "transiciones": {
+    "q0": { "A": "q1" },
+    "q1": { "E": "q2" },
+    "q2": { "I": "q3" },
+    "q3": { "O": "q4" },
+    "q4": { "U": "q5" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "descripcion": "Casos de prueba del AFD de vocales (RF16). 'acepta' indica el resultado esperado.",
+  "casos": [
+    { "cadena": "A E I O U",         "acepta": true,  "descripcion": "Secuencia objetivo" },
+    { "cadena": "∅ A ∅ E I ∅ O U ∅", "acepta": true,  "descripcion": "∅ intercalados no cambian el estado" },
+    { "cadena": "",                  "acepta": false, "descripcion": "Cadena vacía: se queda en q0" },
+    { "cadena": "A E I",             "acepta": false, "descripcion": "Secuencia incompleta" },
+    { "cadena": "A I",               "acepta": false, "descripcion": "Seña fuera de orden" },
+    { "cadena": "E A I O U",         "acepta": false, "descripcion": "Empieza con una seña equivocada" },
+    { "cadena": "A A E I O U",       "acepta": false, "descripcion": "Seña repetida" },
+    { "cadena": "A E I O U A",       "acepta": false, "descripcion": "Símbolo extra después de aceptar" },
+    { "cadena": "U O I E A",         "acepta": false, "descripcion": "Orden invertido" }
+  ]
+}

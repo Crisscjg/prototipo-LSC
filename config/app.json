@@ -1,0 +1,44 @@
+{
+  "camara": {
+    "indice": 0,
+    "ancho": 640,
+    "alto": 480,
+    "espejo": true
+  },
+  "deteccion": {
+    "modelo": "models/hand_landmarker.task",
+    "num_manos": 1,
+    "confianza_deteccion": 0.6,
+    "confianza_presencia": 0.5,
+    "confianza_seguimiento": 0.5
+  },
+  "normalizacion": {
+    "espejar_mano_izquierda": true
+  },
+  "clasificacion": {
+    "modelo": "models/clasificador.joblib",
+    "umbral_confianza": 0.70
+  },
+  "estabilizador": {
+    "fotogramas": 15,
+    "fotogramas_fin": 45
+  },
+  "afd": {
+    "modo": "palabras",
+    "archivo_palabras": "config/palabras.json",
+    "minimizar": true,
+    "archivo": "config/afd.json",
+    "reinicio_automatico_seg": 3.0
+  },
+  "vocabulario": {
+    "archivo": "config/vocabulario.json"
+  },
+  "datos": {
+    "muestras": "data/muestras/muestras.csv",
+    "historial": "data/historial"
+  },
+  "rendimiento": {
+    "fps_objetivo": 20,
+    "latencia_max_ms": 50
+  }
+}

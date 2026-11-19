@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prototipo-lsc"
+version = "0.1.0"
+description = "Prototipo de reconocimiento de señas básicas de la LSC mediante visión artificial y autómatas finitos deterministas"
+requires-python = ">=3.10"
+authors = [
+  { name = "Cristian Julián Camargo García" },
+  { name = "Erik Jhandel Useche Ramírez" },
+  { name = "Daniel Steven Novoa Useche" },
+]
+
+[project.scripts]
+lsc = "lsc.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

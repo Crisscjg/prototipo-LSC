@@ -1,0 +1,210 @@
+{
+  "pendiente": "Confirmar con la guía de LSC del equipo qué letras tienen movimiento y marcarlas como 'dinamica'. Las dinámicas se excluyen del clasificador y del alfabeto del AFD. La marca actual (J, Ñ, Z, LL, RR) es provisional.",
+  "simbolo_vacio": "∅",
+  "meta_muestras_por_sena": 200,
+  "senas": [
+    {
+      "id": "A",
+      "nombre": "Letra A",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "B",
+      "nombre": "Letra B",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "C",
+      "nombre": "Letra C",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "D",
+      "nombre": "Letra D",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "E",
+      "nombre": "Letra E",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "F",
+      "nombre": "Letra F",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "G",
+      "nombre": "Letra G",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "H",
+      "nombre": "Letra H",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "I",
+      "nombre": "Letra I",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "J",
+      "nombre": "Letra J",
+      "tipo": "dinamica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "K",
+      "nombre": "Letra K",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "L",
+      "nombre": "Letra L",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "LL",
+      "nombre": "Letra LL",
+      "tipo": "dinamica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "M",
+      "nombre": "Letra M",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "N",
+      "nombre": "Letra N",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "Ñ",
+      "nombre": "Letra Ñ",
+      "tipo": "dinamica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "O",
+      "nombre": "Letra O",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "P",
+      "nombre": "Letra P",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "Q",
+      "nombre": "Letra Q",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "R",
+      "nombre": "Letra R",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "RR",
+      "nombre": "Letra RR",
+      "tipo": "dinamica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "S",
+      "nombre": "Letra S",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "T",
+      "nombre": "Letra T",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "U",
+      "nombre": "Letra U",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "V",
+      "nombre": "Letra V",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "W",
+      "nombre": "Letra W",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "X",
+      "nombre": "Letra X",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "Y",
+      "nombre": "Letra Y",
+      "tipo": "estatica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    },
+    {
+      "id": "Z",
+      "nombre": "Letra Z",
+      "tipo": "dinamica",
+      "descripcion": "PENDIENTE: describir la configuración de la mano según la guía de LSC del equipo.",
+      "imagen": null
+    }
+  ]
+}
