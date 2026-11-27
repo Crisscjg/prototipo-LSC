@@ -1,0 +1,153 @@
+{
+  "fecha": "2026-11-26T13:56:25",
+  "algoritmo": "svm",
+  "algoritmo_nombre": "SVM (kernel RBF)",
+  "metodo_validacion": "aleatoria estratificada (pocos participantes: no mide el desempeño con personas nuevas)",
+  "n_muestras": 1000,
+  "n_entrenamiento": 750,
+  "n_prueba": 250,
+  "participantes": [
+    "Cristian",
+    "Jhandel",
+    "P01"
+  ],
+  "participantes_prueba": [
+    "Cristian",
+    "Jhandel",
+    "P01"
+  ],
+  "clases": [
+    "A",
+    "B",
+    "C",
+    "M",
+    "∅"
+  ],
+  "muestras_por_clase": {
+    "A": 200,
+    "B": 200,
+    "C": 200,
+    "M": 200,
+    "∅": 200
+  },
+  "condiciones": {
+    "iluminacion": [
+      "natural"
+    ],
+    "fondo": [
+      "uniforme",
+      "variado"
+    ]
+  },
+  "metricas": {
+    "exactitud": 0.996,
+    "aciertos": 249,
+    "total": 250,
+    "precision_macro": 0.996078431372549,
+    "recall_macro": 0.9960000000000001,
+    "f1_macro": 0.9959995999599961,
+    "por_clase": {
+      "A": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 50
+      },
+      "B": {
+        "precision": 1.0,
+        "recall": 0.98,
+        "f1": 0.98989898989899,
+        "soporte": 50
+      },
+      "C": {
+        "precision": 0.9803921568627451,
+        "recall": 1.0,
+        "f1": 0.9900990099009901,
+        "soporte": 50
+      },
+      "M": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 50
+      },
+      "∅": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 50
+      }
+    },
+    "matriz": [
+      [
+        50,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        49,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        50,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        50
+      ]
+    ]
+  },
+  "por_condicion": {
+    "iluminacion": {
+      "natural": {
+        "exactitud": 0.996,
+        "muestras": 250
+      }
+    },
+    "fondo": {
+      "uniforme": {
+        "exactitud": 0.9933333333333333,
+        "muestras": 150
+      },
+      "variado": {
+        "exactitud": 1.0,
+        "muestras": 100
+      }
+    },
+    "participante": {
+      "Cristian": {
+        "exactitud": 1.0,
+        "muestras": 100
+      },
+      "Jhandel": {
+        "exactitud": 0.9932432432432432,
+        "muestras": 148
+      },
+      "P01": {
+        "exactitud": 1.0,
+        "muestras": 2
+      }
+    }
+  },
+  "version_normalizacion": 1,
+  "archivo_muestras": "muestras.csv"
+}

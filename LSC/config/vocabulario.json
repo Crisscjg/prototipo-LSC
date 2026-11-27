@@ -1,0 +1,204 @@
+{
+  "pendiente": "Escribir los pasos de cada letra ('pasos') y agregar una foto propia del equipo ('imagen', ruta relativa al proyecto). Validar con un intérprete o con el INSOR.",
+  "fuente": {
+    "texto": "«Lenguaje de Señas Colombiano – Abecedario» (2010). Validar con un intérprete o con el INSOR.",
+    "url": "https://lenguajedesenascolombiano.blogspot.com"
+  },
+  "simbolo_vacio": "∅",
+  "meta_muestras_por_sena": 200,
+  "senas": [
+    {
+      "id": "A",
+      "nombre": "Vocal A",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "B",
+      "nombre": "Letra B",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "C",
+      "nombre": "Letra C",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "D",
+      "nombre": "Letra D",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "E",
+      "nombre": "Vocal E",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "F",
+      "nombre": "Letra F",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "G",
+      "nombre": "Letra G",
+      "tipo": "dinamica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "H",
+      "nombre": "Letra H",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "I",
+      "nombre": "Vocal I",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "J",
+      "nombre": "Letra J",
+      "tipo": "dinamica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "K",
+      "nombre": "Letra K",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "L",
+      "nombre": "Letra L",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "M",
+      "nombre": "Letra M",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "N",
+      "nombre": "Letra N",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "Ñ",
+      "nombre": "Letra Ñ",
+      "tipo": "dinamica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "O",
+      "nombre": "Vocal O",
+      "tipo": "estatica",
+      "pasos": [
+        "Forma una C con la mano: dedos curvados y el pulgar separado.",
+        "Junta las puntas de los dedos con la punta del pulgar hasta formar un círculo.",
+        "Mantén la mano quieta frente a la cámara durante un segundo."
+      ],
+      "imagen": null
+    },
+    {
+      "id": "P",
+      "nombre": "Letra P",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "Q",
+      "nombre": "Letra Q",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "R",
+      "nombre": "Letra R",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "S",
+      "nombre": "Letra S",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "T",
+      "nombre": "Letra T",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "U",
+      "nombre": "Vocal U",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "V",
+      "nombre": "Letra V",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "W",
+      "nombre": "Letra W",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "X",
+      "nombre": "Letra X",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "Y",
+      "nombre": "Letra Y",
+      "tipo": "estatica",
+      "pasos": [],
+      "imagen": null
+    },
+    {
+      "id": "Z",
+      "nombre": "Letra Z",
+      "tipo": "dinamica",
+      "pasos": [],
+      "imagen": null
+    }
+  ]
+}
